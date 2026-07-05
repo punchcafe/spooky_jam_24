@@ -1,11 +1,11 @@
 [gd_scene load_steps=8 format=3 uid="uid://bejmh15ky6uyo"]
 
-[ext_resource type="Script" path="res://level/bgm_manager.gd" id="1_c5ldv"]
-[ext_resource type="AudioStream" uid="uid://dj4yqsn5is64f" path="res://sounds/SJ_BGM_00_intro.wav" id="2_f081l"]
-[ext_resource type="AudioStream" uid="uid://ujcd0k273l60" path="res://sounds/SJ_BGM_01_light_loop.wav" id="3_hgpkx"]
-[ext_resource type="AudioStream" uid="uid://bihhojpffxn5d" path="res://sounds/SJ_BGM_02_med_loop.wav" id="4_qrcww"]
-[ext_resource type="AudioStream" uid="uid://dwddl14qe2532" path="res://sounds/SJ_BGM_03_heavy_loop.wav" id="5_h0x3a"]
-[ext_resource type="AudioStream" uid="uid://837wtes3pqgn" path="res://sounds/SJ_BGM_04_outro.wav" id="6_c4gso"]
+[ext_resource type="Script" uid="uid://20k5462oja0m" path="res://level/bgm_manager.gd" id="1_c5ldv"]
+[ext_resource type="AudioStream" uid="uid://5aknk5lbq176" path="res://sounds/SJ_BGM_00_intro.wav" id="2_f081l"]
+[ext_resource type="AudioStream" uid="uid://fd2i7sbtesin" path="res://sounds/SJ_BGM_01_light_loop.wav" id="3_hgpkx"]
+[ext_resource type="AudioStream" uid="uid://jv4ob0t2o2po" path="res://sounds/SJ_BGM_02_med_loop.wav" id="4_qrcww"]
+[ext_resource type="AudioStream" uid="uid://cp8ldiblo6i18" path="res://sounds/SJ_BGM_03_heavy_loop.wav" id="5_h0x3a"]
+[ext_resource type="AudioStream" uid="uid://tpkyi6rwamsm" path="res://sounds/SJ_BGM_04_outro.wav" id="6_c4gso"]
 
 [sub_resource type="AudioStreamSynchronized" id="AudioStreamSynchronized_yxvpn"]
 stream_count = 3

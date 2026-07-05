@@ -1,9 +1,9 @@
 [gd_scene load_steps=5 format=3 uid="uid://pcp3ity8cgit"]
 
-[ext_resource type="Script" path="res://level/platforms/moving_platform.gd" id="1_ltn1n"]
-[ext_resource type="Script" path="res://level/platforms/moving_platform_proxy.gd" id="1_s1f2q"]
-[ext_resource type="PackedScene" uid="uid://dqibx6u584k50" path="res://assets/spookyjam_platform_wide_moving.gltf" id="3_b2fe0"]
-[ext_resource type="PackedScene" uid="uid://5d6vd7ingsa6" path="res://assets/spookyjam_platform_wide.gltf" id="3_rt8lt"]
+[ext_resource type="Script" uid="uid://co3c17wk6s5e3" path="res://level/platforms/moving_platform.gd" id="1_ltn1n"]
+[ext_resource type="Script" uid="uid://b0i2m5ftgl5m5" path="res://level/platforms/moving_platform_proxy.gd" id="1_s1f2q"]
+[ext_resource type="PackedScene" uid="uid://7c58e3xktr0i" path="res://assets/spookyjam_platform_wide_moving.gltf" id="3_b2fe0"]
+[ext_resource type="PackedScene" uid="uid://dfyv82vby25pj" path="res://assets/spookyjam_platform_wide.gltf" id="3_rt8lt"]
 
 [node name="Node3D" type="Node3D"]
 transform = Transform3D(0.999921, 0, 0, 0, 1, 0, 0, 0, 0.999921, 0, 0, 0)

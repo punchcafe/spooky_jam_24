@@ -1,12 +1,12 @@
 [gd_scene load_steps=22 format=3 uid="uid://biaidqh46uhsm"]
 
-[ext_resource type="Script" path="res://level/player/player.gd" id="1_8idxh"]
-[ext_resource type="Shader" path="res://shaders/crt.gdshader" id="2_kvp8e"]
-[ext_resource type="Texture2D" uid="uid://csd3jvyxijo2j" path="res://level/player/pumpkin_thief.png" id="3_hgxwq"]
-[ext_resource type="Script" path="res://level/player/sound_fx_player.gd" id="4_runl5"]
-[ext_resource type="AudioStream" uid="uid://m7c5nngpe7hw" path="res://sounds/SJ_Jump.wav" id="5_2e1wm"]
-[ext_resource type="AudioStream" uid="uid://1hgnilsdaxf7" path="res://sounds/SJ_Land.wav" id="6_ljxn6"]
-[ext_resource type="AudioStream" uid="uid://54rsx00e18ad" path="res://sounds/SJ_Death_NoJingle.wav" id="7_myljh"]
+[ext_resource type="Script" uid="uid://c0qtq6fwtw76k" path="res://level/player/player.gd" id="1_8idxh"]
+[ext_resource type="Shader" uid="uid://blh62a2j08a33" path="res://shaders/crt.gdshader" id="2_kvp8e"]
+[ext_resource type="Texture2D" uid="uid://mxaraww4s2gf" path="res://level/player/pumpkin_thief.png" id="3_hgxwq"]
+[ext_resource type="Script" uid="uid://dpkxw242f3cm2" path="res://level/player/sound_fx_player.gd" id="4_runl5"]
+[ext_resource type="AudioStream" uid="uid://de8nxc16p4flv" path="res://sounds/SJ_Jump.wav" id="5_2e1wm"]
+[ext_resource type="AudioStream" uid="uid://b57m11jevl12q" path="res://sounds/SJ_Land.wav" id="6_ljxn6"]
+[ext_resource type="AudioStream" uid="uid://dr6r3ti5hlglx" path="res://sounds/SJ_Death_NoJingle.wav" id="7_myljh"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_w6dwc"]
 size = Vector3(0.5, 0.5, 0.5)
@@ -180,15 +180,15 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_v4wmw"]
 _data = {
-"dying": SubResource("Animation_3m7d0"),
-"jumping_ascending": SubResource("Animation_gjlb7"),
-"jumping_crouch": SubResource("Animation_jdtqi"),
-"jumping_double_jump": SubResource("Animation_d5ykl"),
-"jumping_falling": SubResource("Animation_ikv2j"),
-"jumping_intial_ascend": SubResource("Animation_2gf2p"),
-"jumping_midair": SubResource("Animation_np5vc"),
-"running": SubResource("Animation_ujpcc"),
-"standing": SubResource("Animation_f0b6l")
+&"dying": SubResource("Animation_3m7d0"),
+&"jumping_ascending": SubResource("Animation_gjlb7"),
+&"jumping_crouch": SubResource("Animation_jdtqi"),
+&"jumping_double_jump": SubResource("Animation_d5ykl"),
+&"jumping_falling": SubResource("Animation_ikv2j"),
+&"jumping_intial_ascend": SubResource("Animation_2gf2p"),
+&"jumping_midair": SubResource("Animation_np5vc"),
+&"running": SubResource("Animation_ujpcc"),
+&"standing": SubResource("Animation_f0b6l")
 }
 
 [node name="CharacterBody3D" type="CharacterBody3D"]

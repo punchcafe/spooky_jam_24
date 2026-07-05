@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://bwn805ots7edj"]
 
-[ext_resource type="PackedScene" uid="uid://cglqdhomm8sd3" path="res://assets/spookyjam_titlescreen.gltf" id="1_qxiri"]
+[ext_resource type="PackedScene" uid="uid://c1u3fgvbt74fr" path="res://assets/spookyjam_titlescreen.gltf" id="1_qxiri"]
 
 [node name="blockbench_export" instance=ExtResource("1_qxiri")]
 
