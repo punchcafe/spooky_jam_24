@@ -8,7 +8,7 @@ func _ready() -> void:
 		$FogVolume.queue_free()
 
 func _process(_delta: float) -> void:
-	position += Vector3(0, 0.02, 0)
+	position += Vector3(0, _delta*0.9, 0)
 
 
 func _on_body_entered(body: Node3D) -> void:
